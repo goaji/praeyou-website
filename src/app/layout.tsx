@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     // Pages only set their own name, e.g. "Impressum" → "Impressum – PräYou"
     template: `%s – ${BRAND}`,
   },
-  description: "Massage & Prävention in Grafenau – exklusiv für Frauen.",
+  description: "Massage & Prävention in Grafenau.",
 };
 
 export default function RootLayout({

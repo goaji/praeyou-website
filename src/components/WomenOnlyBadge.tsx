@@ -1,5 +1,6 @@
 /**
- * "Exklusiv für Frauen" pill. The owner wants this very visible: shown on the hero and on /leistungen.
+ * "Exklusiv für Frauen" pill. Not shown anywhere for now (owner asked to remove it, Dec 2026);
+ * it used to sit on the hero and on /leistungen. Kept so it can be put back.
  */
 export default function WomenOnlyBadge({ className = "" }: { className?: string }) {
     return (
